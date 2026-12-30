@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I'm Manjit, a BEIT student at Pokhara University, Nepal.
+Learning more than the syllabus.
+
+Exploring Stuffs !
